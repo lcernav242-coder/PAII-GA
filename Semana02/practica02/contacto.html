@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="author" content="DevAula Escuela de Software" />
+  <title>Contacto | DevAula Escuela de Software</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <div id="contenedor">
+
+    <header>
+      <img src="img/logo.svg" alt="Logo DevAula" />
+      <h1>DevAula Escuela de Software</h1>
+      <p>Aprende a programar, construye tu futuro</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html" target="inicio">Inicio</a></li>
+        <li><a href="quienes-somos.html" target="quienes">Quiénes somos</a></li>
+        <li><a href="cursos.html" target="cursos">Cursos</a></li>
+        <li><a href="contacto.html" class="activo">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <aside>
+        <figure>
+          <img src="img/cohete.svg" alt="Cohete despegando" />
+          <figcaption>Impulsa tu carrera</figcaption>
+        </figure>
+        <figure>
+          <img src="img/certificado.svg" alt="Certificado con sello" />
+          <figcaption>Certificación al terminar</figcaption>
+        </figure>
+      </aside>
+
+      <section id="principal">
+        <h2>Contáctanos</h2>
+        <img src="img/contacto.svg" alt="Correo, teléfono y mensajes" class="imagen-principal" />
+        <p>
+          Déjanos tus datos y te enviaremos la información del curso que te interesa.
+        </p>
+
+        <form action="#" method="post">
+          <table class="formulario">
+            <tr>
+              <td class="etiqueta">Nombres y apellidos:</td>
+              <td><input type="text" name="nombres" /></td>
+            </tr>
+            <tr>
+              <td class="etiqueta">DNI:</td>
+              <td><input type="text" name="dni" /></td>
+            </tr>
+            <tr>
+              <td class="etiqueta">Correo electrónico:</td>
+              <td><input type="text" name="correo" /></td>
+            </tr>
+            <tr>
+              <td class="etiqueta">Celular:</td>
+              <td><input type="text" name="celular" /></td>
+            </tr>
+            <tr>
+              <td class="etiqueta">Curso de interés:</td>
+              <td>
+                <select name="curso">
+                  <option value="" selected>-- Selecciona --</option>
+                  <option value="logica">Lógica de programación</option>
+                  <option value="web">Maquetación web con HTML5 y CSS3</option>
+                  <option value="js">Programación con JavaScript</option>
+                  <option value="sql">Bases de datos con SQL Server</option>
+                  <option value="csharp">Desarrollo de aplicaciones con C#</option>
+                  <option value="php">Aplicaciones web con PHP y MySQL</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td class="etiqueta">Turno:</td>
+              <td>
+                <input type="radio" name="turno" value="manana" /> Mañana
+                <input type="radio" name="turno" value="noche" /> Noche
+                <input type="radio" name="turno" value="sabado" /> Sábados
+              </td>
+            </tr>
+            <tr>
+              <td class="etiqueta">Consulta:</td>
+              <td><textarea name="consulta" rows="5" cols="35"></textarea></td>
+            </tr>
+            <tr>
+              <td colspan="2" class="centrado">
+                <input type="checkbox" name="boletin" value="si" /> Deseo recibir novedades por correo
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2" class="centrado">
+                <input type="submit" value="Enviar consulta" />
+                <input type="reset" value="Borrar" />
+              </td>
+            </tr>
+          </table>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Derechos reservados DevAula Escuela de Software</p>
+      <p>Av. Brasil 2840, Jesús María - Telf. 01 482 7310</p>
+    </footer>
+
+  </div>
+</body>
+</html>

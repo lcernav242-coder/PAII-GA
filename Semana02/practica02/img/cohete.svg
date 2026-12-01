@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <rect width="400" height="320" fill="#3d1f5c"/>
+  <g fill="#ffffff">
+    <circle cx="50" cy="40" r="2"/><circle cx="120" cy="80" r="3"/><circle cx="330" cy="50" r="2"/>
+    <circle cx="300" cy="120" r="3"/><circle cx="80" cy="160" r="2"/><circle cx="350" cy="190" r="2"/>
+    <circle cx="160" cy="30" r="2"/><circle cx="260" cy="20" r="3"/>
+  </g>
+  <circle cx="330" cy="80" r="22" fill="#ffc145" opacity="0.9"/>
+  <!-- llama -->
+  <path d="M180 232 Q200 305 220 232 Z" fill="#ff6b4a"/>
+  <path d="M189 232 Q200 280 211 232 Z" fill="#ffc145"/>
+  <!-- aletas -->
+  <path d="M166 175 L128 238 L170 222 Z" fill="#ff6b4a"/>
+  <path d="M234 175 L272 238 L230 222 Z" fill="#ff6b4a"/>
+  <!-- cuerpo -->
+  <path d="M200 45 C242 88 246 160 236 222 L164 222 C154 160 158 88 200 45 Z" fill="#f7f3ee"/>
+  <path d="M200 45 C214 60 224 76 230 92 L170 92 C176 76 186 60 200 45 Z" fill="#ff6b4a"/>
+  <circle cx="200" cy="135" r="20" fill="#8fd3ff" stroke="#6c3fa0" stroke-width="6"/>
+  <rect x="178" y="222" width="44" height="12" rx="3" fill="#6c3fa0"/>
+  <!-- nubes -->
+  <g fill="#6c3fa0">
+    <circle cx="90" cy="320" r="50"/><circle cx="160" cy="330" r="45"/>
+    <circle cx="250" cy="330" r="45"/><circle cx="320" cy="318" r="52"/>
+  </g>
+</svg>

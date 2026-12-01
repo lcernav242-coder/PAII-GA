@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380">
+  <rect width="760" height="380" fill="#efe7f7"/>
+  <circle cx="560" cy="170" r="170" fill="#e3d5f2"/>
+  <rect y="320" width="760" height="60" fill="#d9c8ec"/>
+
+  <!-- ventana de código -->
+  <rect x="400" y="50" width="300" height="200" rx="12" fill="#2d1b45"/>
+  <rect x="400" y="50" width="300" height="32" rx="12" fill="#45306a"/>
+  <rect x="400" y="70" width="300" height="12" fill="#45306a"/>
+  <circle cx="422" cy="66" r="6" fill="#ff6b4a"/>
+  <circle cx="442" cy="66" r="6" fill="#ffc145"/>
+  <circle cx="462" cy="66" r="6" fill="#4cd18b"/>
+  <rect x="420" y="100" width="90" height="10" rx="5" fill="#ff6b4a"/>
+  <rect x="520" y="100" width="60" height="10" rx="5" fill="#8fd3ff"/>
+  <rect x="445" y="125" width="120" height="10" rx="5" fill="#c9a7ff"/>
+  <rect x="445" y="150" width="70" height="10" rx="5" fill="#ffc145"/>
+  <rect x="525" y="150" width="110" height="10" rx="5" fill="#8fd3ff"/>
+  <rect x="470" y="175" width="140" height="10" rx="5" fill="#4cd18b"/>
+  <rect x="445" y="200" width="80" height="10" rx="5" fill="#c9a7ff"/>
+  <rect x="420" y="225" width="40" height="10" rx="5" fill="#ff6b4a"/>
+
+  <!-- línea punteada de la laptop a la ventana -->
+  <path d="M275 205 C330 205 340 150 395 150" fill="none" stroke="#6c3fa0" stroke-width="3" stroke-dasharray="6 6"/>
+
+  <!-- planta -->
+  <ellipse cx="50" cy="250" rx="14" ry="34" fill="#4cd18b" transform="rotate(-20 50 250)"/>
+  <ellipse cx="78" cy="245" rx="14" ry="38" fill="#3bb877" transform="rotate(15 78 245)"/>
+  <ellipse cx="64" cy="235" rx="12" ry="40" fill="#4cd18b"/>
+  <path d="M42 280 H88 L82 322 H48 Z" fill="#ff6b4a"/>
+
+  <!-- silla -->
+  <rect x="175" y="150" width="90" height="105" rx="14" fill="#3d1f5c"/>
+  <!-- estudiante -->
+  <path d="M180 255 V215 Q180 180 220 180 Q260 180 260 215 V255 Z" fill="#ff6b4a"/>
+  <circle cx="220" cy="150" r="27" fill="#f1c27d"/>
+  <path d="M192 145 Q194 115 222 116 Q250 118 248 148 Q236 132 220 134 Q204 136 192 145 Z" fill="#2b1a10"/>
+  <!-- escritorio y laptop (vista trasera) -->
+  <rect x="160" y="200" width="110" height="56" rx="5" fill="#b9a3d6"/>
+  <circle cx="215" cy="228" r="9" fill="#ffffff"/>
+  <rect x="90" y="255" width="270" height="12" rx="3" fill="#6c3fa0"/>
+  <rect x="105" y="267" width="10" height="55" fill="#6c3fa0"/>
+  <rect x="335" y="267" width="10" height="55" fill="#6c3fa0"/>
+  <!-- taza -->
+  <rect x="300" y="228" width="24" height="27" rx="3" fill="#ffffff"/>
+  <path d="M324 235 q10 0 10 8 q0 8 -10 8" fill="none" stroke="#ffffff" stroke-width="4"/>
+
+  <!-- símbolos flotantes -->
+  <text x="110" y="90" font-family="Courier New, monospace" font-size="34" font-weight="bold" fill="#6c3fa0">{ }</text>
+  <circle cx="330" cy="70" r="16" fill="none" stroke="#ff6b4a" stroke-width="5" stroke-dasharray="7 4"/>
+</svg>

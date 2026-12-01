@@ -1,0 +1,50 @@
+*{
+
+    font-family: "lucida Sans" "lucida Sans";
+}
+ .titulo {
+            color: red;
+        }
+
+        a{
+            cursor: hand;
+        }
+
+
+        h1,h2,h3{
+
+            text-decoration: underline;
+        }
+
+    main h2{
+        color:cornflowerblue;
+    }
+
+    #cabecera{
+        background-color:darkgray;
+    }
+
+    section>p{
+        font-weight:bold;
+    }
+
+    h2+p{
+        color:aqua;
+        font-size : 2px
+    }
+
+    input[checked]{ /* esto se va a cambiar */
+        border:2px solid;
+    }
+
+    input[name="dni"]{
+        background-color: blueviolet;
+    }
+
+    h2:hover{
+        color:red;
+    }
+
+    h3{
+        font-style: italic;
+    }

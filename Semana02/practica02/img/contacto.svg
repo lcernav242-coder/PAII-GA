@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240">
+  <rect width="760" height="240" fill="#efe7f7"/>
+  <!-- celular -->
+  <rect x="140" y="40" width="86" height="160" rx="14" fill="#3d1f5c"/>
+  <rect x="150" y="58" width="66" height="118" rx="4" fill="#8fd3ff"/>
+  <circle cx="183" cy="188" r="6" fill="#b9a3d6"/>
+  <rect x="160" y="75" width="46" height="10" rx="5" fill="#ffffff"/>
+  <rect x="160" y="95" width="34" height="10" rx="5" fill="#ffffff"/>
+  <!-- sobre -->
+  <rect x="290" y="60" width="200" height="130" rx="8" fill="#ffffff" stroke="#6c3fa0" stroke-width="4"/>
+  <polyline points="290,64 390,140 490,64" fill="none" stroke="#6c3fa0" stroke-width="4"/>
+  <circle cx="470" cy="70" r="26" fill="#ff6b4a"/>
+  <text x="470" y="80" font-family="Verdana, sans-serif" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">@</text>
+  <!-- burbuja de chat -->
+  <rect x="550" y="70" width="150" height="74" rx="18" fill="#ff6b4a"/>
+  <polygon points="575,140 570,170 605,142" fill="#ff6b4a"/>
+  <g fill="#ffffff">
+    <circle cx="595" cy="107" r="8"/><circle cx="625" cy="107" r="8"/><circle cx="655" cy="107" r="8"/>
+  </g>
+  <g stroke="#6c3fa0" stroke-width="3" stroke-dasharray="5 6" fill="none">
+    <path d="M232 120 H284"/><path d="M496 120 H544"/>
+  </g>
+</svg>
