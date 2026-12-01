@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV - Luis Cerna</title>
+
+  <!-- Bootstrap desde CDN (requiere internet) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+
+  <!-- CSS interno -->
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #eef1f4;
+      color: #2d3a45;
+    }
+
+    /* Barra de navegación */
+    .navbar {
+      background-color: #2f4858;
+    }
+
+    .navbar .nav-link:hover {
+      color: #e3b37a;
+    }
+
+    /* Sección de inicio */
+    #inicio {
+      background-color: #3d5a6c;
+      color: white;
+      padding: 70px 0;
+    }
+
+    #inicio h1 {
+      font-size: 44px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    #inicio .rol {
+      color: #e3b37a;
+      font-size: 20px;
+    }
+
+    .foto {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 5px solid white;
+      background-color: #c98b52;
+      color: white;
+      font-size: 56px;
+      font-weight: bold;
+    }
+
+    /* Secciones */
+    section {
+      padding: 25px 0;
+    }
+
+    /* Recuadro blanco que encierra cada sección */
+    .marco {
+      background-color: white;
+      border: 1px solid #dde3e8;
+      border-radius: 12px;
+      padding: 35px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    /* Títulos de cada sección */
+    .titulo {
+      color: #2f4858;
+      font-weight: bold;
+      display: inline-block;
+      border-bottom: 3px solid #c98b52;
+      padding-bottom: 6px;
+      margin-bottom: 30px;
+    }
+
+    /* Tarjetas */
+    .card {
+      border: 1px solid #dde3e8;
+      border-top: 4px solid #3d5a6c;
+      border-radius: 10px;
+    }
+
+    .card:hover {
+      border-top-color: #c98b52;
+      background-color: #f8f9fa;
+    }
+
+    .card-title {
+      color: #2f4858;
+      font-weight: bold;
+    }
+
+    /* Tabla */
+    .table thead th {
+      background-color: #3d5a6c;
+      color: white;
+    }
+
+    /* Habilidades */
+    .habilidad {
+      background-color: #eef1f4;
+      color: #2f4858;
+      border: 1px solid #cfd8df;
+      border-radius: 8px;
+      padding: 15px;
+      font-weight: bold;
+    }
+
+    .habilidad:hover {
+      background-color: #3d5a6c;
+      color: white;
+    }
+
+    /* Botón personalizado */
+    .btn-dorado {
+      background-color: #c98b52;
+      color: white;
+    }
+
+    .btn-dorado:hover {
+      background-color: #b07440;
+      color: white;
+    }
+
+    /* Pie de página */
+    footer {
+      background-color: #2f4858;
+      color: #c5d0d8;
+      padding: 15px 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">Luis Cerna</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#perfil">Perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#educacion">Educación</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== INICIO ========== -->
+  <header id="inicio" class="text-center">
+    <div class="container">
+      <!-- d-flex + justify-content-center + align-items-center centran "LC" dentro del círculo -->
+      <div class="foto d-flex justify-content-center align-items-center mx-auto">LC</div>
+      <h1>Luis Cerna</h1>
+      <p class="rol">Estudiante de Ingeniería de Sistemas</p>
+      <p>Universidad Nacional de Cajamarca · Ciclo V</p>
+      <a href="#contacto" class="btn btn-dorado m-1">Contáctame</a>
+      <a href="#proyectos" class="btn btn-outline-light m-1">Ver proyectos</a>
+    </div>
+  </header>
+
+  <!-- ========== PERFIL ========== -->
+  <section id="perfil">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="marco text-center">
+            <h2 class="titulo">Perfil</h2>
+            <p class="fs-5">
+              Estudiante de Ingeniería de Sistemas en la Universidad Nacional de Cajamarca (UNC) con interés en el
+              análisis de datos, bases de datos relacionales y programación. Cuento con base práctica en diseño y
+              consultas en SQL, desarrollo de aplicaciones con lógica conectada a datos y control de versiones con Git.
+              Busco seguir fortaleciendo mis habilidades en ciencia de datos mediante proyectos prácticos y aprendizaje continuo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCACIÓN ========== -->
+  <section id="educacion">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="marco">
+            <div class="text-center">
+              <h2 class="titulo">Educación</h2>
+            </div>
+
+            <div class="row">
+              <div class="col-md-6 mb-4">
+                <div class="card h-100 text-center">
+                  <div class="card-body">
+                    <h5 class="card-title">Ingeniería de Sistemas</h5>
+                    <p class="text-muted mb-2">Universidad Nacional de Cajamarca</p>
+                    <span class="badge bg-success">En curso - Ciclo V</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 mb-4">
+                <div class="card h-100 text-center">
+                  <div class="card-body">
+                    <h5 class="card-title">Inglés</h5>
+                    <p class="text-muted mb-2">Formación complementaria</p>
+                    <span class="badge bg-secondary">Pre Intermedio (en curso)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h5 class="text-center mb-3">Cursos relevantes</h5>
+            <table class="table table-bordered table-striped table-hover text-center mb-0">
+              <thead>
+                <tr>
+                  <th>N°</th>
+                  <th>Curso</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>Base de Datos</td></tr>
+                <tr><td>2</td><td>Programación Aplicada</td></tr>
+                <tr><td>3</td><td>Estadística</td></tr>
+                <tr><td>4</td><td>Investigación de Operaciones</td></tr>
+                <tr><td>5</td><td>Sistemas Digitales</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROYECTOS ========== -->
+  <section id="proyectos">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="marco">
+            <div class="text-center">
+              <h2 class="titulo">Proyectos académicos</h2>
+            </div>
+
+            <div class="row">
+              <div class="col-md-6 mb-4 mb-md-0">
+                <div class="card h-100">
+                  <div class="card-body">
+                    <h5 class="card-title">Diseño, Migración y Administración de Bases de Datos Relacionales</h5>
+                    <p>
+                      <span class="badge bg-secondary">SQL Server</span>
+                      <span class="badge bg-secondary">PostgreSQL</span>
+                      <span class="badge bg-secondary">Git/GitHub</span>
+                    </p>
+                    <ul>
+                      <li>Modelado de tablas, relaciones, vistas, funciones y procedimientos almacenados en distintos dominios (comercio, salud, turismo y gestión de gimnasios).</li>
+                      <li>Ejecución de respaldos (backups), migración de esquemas y control de versiones de scripts SQL mediante repositorios en GitHub.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="card h-100">
+                  <div class="card-body">
+                    <h5 class="card-title">Aplicaciones de Escritorio y Web Conectadas a Datos</h5>
+                    <p>
+                      <span class="badge bg-secondary">C# (.NET / WPF)</span>
+                      <span class="badge bg-secondary">Visual Studio</span>
+                      <span class="badge bg-secondary">Python</span>
+                      <span class="badge bg-secondary">SQL Server</span>
+                    </p>
+                    <ul>
+                      <li>Desarrollo de aplicaciones con interfaz de usuario conectadas a bases de datos relacionales para consulta y gestión de registros.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HABILIDADES ========== -->
+  <section id="habilidades">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="marco text-center">
+            <h2 class="titulo">Habilidades</h2>
+            <div class="row">
+              <div class="col-6 col-md-3 mb-3 mb-md-0"><div class="habilidad">SQL</div></div>
+              <div class="col-6 col-md-3 mb-3 mb-md-0"><div class="habilidad">C# / .NET</div></div>
+              <div class="col-6 col-md-3"><div class="habilidad">Python</div></div>
+              <div class="col-6 col-md-3"><div class="habilidad">Git / GitHub</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACTO ========== -->
+  <section id="contacto">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="marco text-center">
+            <h2 class="titulo">Contacto</h2>
+            <p class="mb-4">¿Tienes un proyecto o una oportunidad de prácticas? Escríbeme.</p>
+            <a href="mailto:luiscerna0706@gmail.com" class="btn btn-outline-secondary m-1">luiscerna0706@gmail.com</a>
+            <a href="tel:+51938972962" class="btn btn-outline-secondary m-1">+51 938 972 962</a>
+            <a href="https://www.linkedin.com/in/luis-cerna-4968a8434" target="_blank" class="btn btn-dorado m-1">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PIE DE PÁGINA ========== -->
+  <footer class="text-center">
+    <div class="container">
+      <small>© 2026 Luis Cerna · Programación Aplicada II</small>
+    </div>
+  </footer>
+
+  <!-- JavaScript de Bootstrap (necesario para el menú en celular) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
